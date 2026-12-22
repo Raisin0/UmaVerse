@@ -1,0 +1,2491 @@
+{
+  "source": "https://umapyoi.net/docs/index.html",
+  "generated_at": "2026-12-21T17:21:47.820062+00:00",
+  "count": 276,
+  "outfits": [
+    {
+      "chara_game_id": 1001,
+      "chara_web_id": 4737,
+      "gametora": "100101-special-week",
+      "id": 100101,
+      "title": "[Special Dreamer]",
+      "character_web_id": 4737,
+      "character_name": "Special Week"
+    },
+    {
+      "chara_game_id": 1001,
+      "chara_web_id": 4737,
+      "gametora": "100102-special-week",
+      "id": 100102,
+      "title": "[Hopping ♪ Vitamin Heart]",
+      "character_web_id": 4737,
+      "character_name": "Special Week"
+    },
+    {
+      "chara_game_id": 1001,
+      "chara_web_id": 4737,
+      "gametora": "100103-special-week",
+      "id": 100103,
+      "title": "[Supreme Commander of the Rising Sun]",
+      "character_web_id": 4737,
+      "character_name": "Special Week"
+    },
+    {
+      "chara_game_id": 1002,
+      "chara_web_id": 4536,
+      "gametora": "100201-silence-suzuka",
+      "id": 100201,
+      "title": "[Silent Innocence]",
+      "character_web_id": 4536,
+      "character_name": "Silence Suzuka"
+    },
+    {
+      "chara_game_id": 1002,
+      "chara_web_id": 4536,
+      "gametora": "100202-silence-suzuka",
+      "id": 100202,
+      "title": "[Emerald Among the Waves]",
+      "character_web_id": 4536,
+      "character_name": "Silence Suzuka"
+    },
+    {
+      "chara_game_id": 1003,
+      "chara_web_id": 4550,
+      "gametora": "100301-tokai-teio",
+      "id": 100301,
+      "title": "[Top of Joyful]",
+      "character_web_id": 4550,
+      "character_name": "Tokai Teio"
+    },
+    {
+      "chara_game_id": 1003,
+      "chara_web_id": 4550,
+      "gametora": "100302-tokai-teio",
+      "id": 100302,
+      "title": "[Beyond the Horizon]",
+      "character_web_id": 4550,
+      "character_name": "Tokai Teio"
+    },
+    {
+      "chara_game_id": 1003,
+      "chara_web_id": 4550,
+      "gametora": "100303-tokai-teio",
+      "id": 100303,
+      "title": "[Dream Butterfly of Purple Clouds]",
+      "character_web_id": 4550,
+      "character_name": "Tokai Teio"
+    },
+    {
+      "chara_game_id": 1004,
+      "chara_web_id": 4844,
+      "gametora": "100401-maruzensky",
+      "id": 100401,
+      "title": "[Rouge Formula]",
+      "character_web_id": 4844,
+      "character_name": "Maruzensky"
+    },
+    {
+      "chara_game_id": 1004,
+      "chara_web_id": 4844,
+      "gametora": "100402-maruzensky",
+      "id": 100402,
+      "title": "[Blasting Off ☆ Summer Night]",
+      "character_web_id": 4844,
+      "character_name": "Maruzensky"
+    },
+    {
+      "chara_game_id": 1004,
+      "chara_web_id": 4844,
+      "gametora": "100403-maruzensky",
+      "id": 100403,
+      "title": "[Auspicious Maiden of Divine Speed]",
+      "character_web_id": 4844,
+      "character_name": "Maruzensky"
+    },
+    {
+      "chara_game_id": 1005,
+      "chara_web_id": 4868,
+      "gametora": "100501-fuji-kiseki",
+      "id": 100501,
+      "title": "[Shooting Star Revue]",
+      "character_web_id": 4868,
+      "character_name": "Fuji Kiseki"
+    },
+    {
+      "chara_game_id": 1005,
+      "chara_web_id": 4868,
+      "gametora": "100502-fuji-kiseki",
+      "id": 100502,
+      "title": "[Succès Étoile]",
+      "character_web_id": 4868,
+      "character_name": "Fuji Kiseki"
+    },
+    {
+      "chara_game_id": 1005,
+      "chara_web_id": 4868,
+      "gametora": "100503-fuji-kiseki",
+      "id": 100503,
+      "title": "[Blanche Étoile]",
+      "character_web_id": 4868,
+      "character_name": "Fuji Kiseki"
+    },
+    {
+      "chara_game_id": 1006,
+      "chara_web_id": 4879,
+      "gametora": "100601-oguri-cap",
+      "id": 100601,
+      "title": "[Starlight Beat]",
+      "character_web_id": 4879,
+      "character_name": "Oguri Cap"
+    },
+    {
+      "chara_game_id": 1006,
+      "chara_web_id": 4879,
+      "gametora": "100602-oguri-cap",
+      "id": 100602,
+      "title": "[Miraculous White Star]",
+      "character_web_id": 4879,
+      "character_name": "Oguri Cap"
+    },
+    {
+      "chara_game_id": 1006,
+      "chara_web_id": 4879,
+      "gametora": "100603-oguri-cap",
+      "id": 100603,
+      "title": "[Cinderella Gray]",
+      "character_web_id": 4879,
+      "character_name": "Oguri Cap"
+    },
+    {
+      "chara_game_id": 1007,
+      "chara_web_id": 4891,
+      "gametora": "100701-gold-ship",
+      "id": 100701,
+      "title": "[Red Strife]",
+      "character_web_id": 4891,
+      "character_name": "Gold Ship"
+    },
+    {
+      "chara_game_id": 1007,
+      "chara_web_id": 4891,
+      "gametora": "100702-gold-ship",
+      "id": 100702,
+      "title": "[Run! Fun! Watergun!]",
+      "character_web_id": 4891,
+      "character_name": "Gold Ship"
+    },
+    {
+      "chara_game_id": 1007,
+      "chara_web_id": 4891,
+      "gametora": "100703-gold-ship",
+      "id": 100703,
+      "title": "[La Mode 564]",
+      "character_web_id": 4891,
+      "character_name": "Gold Ship"
+    },
+    {
+      "chara_game_id": 1008,
+      "chara_web_id": 4903,
+      "gametora": "100801-vodka",
+      "id": 100801,
+      "title": "[Wild Top Gear]",
+      "character_web_id": 4903,
+      "character_name": "Vodka"
+    },
+    {
+      "chara_game_id": 1008,
+      "chara_web_id": 4903,
+      "gametora": "100802-vodka",
+      "id": 100802,
+      "title": "[Unfreezable Firewater]",
+      "character_web_id": 4903,
+      "character_name": "Vodka"
+    },
+    {
+      "chara_game_id": 1009,
+      "chara_web_id": 4915,
+      "gametora": "100901-daiwa-scarlet",
+      "id": 100901,
+      "title": "[Top of Blue]",
+      "character_web_id": 4915,
+      "character_name": "Daiwa Scarlet"
+    },
+    {
+      "chara_game_id": 1009,
+      "chara_web_id": 4915,
+      "gametora": "100902-daiwa-scarlet",
+      "id": 100902,
+      "title": "[Scarlet Nuit Étoilée]",
+      "character_web_id": 4915,
+      "character_name": "Daiwa Scarlet"
+    },
+    {
+      "chara_game_id": 1009,
+      "chara_web_id": 4915,
+      "gametora": "100903-daiwa-scarlet",
+      "id": 100903,
+      "title": "[Cobalt Gale]",
+      "character_web_id": 4915,
+      "character_name": "Daiwa Scarlet"
+    },
+    {
+      "chara_game_id": 1010,
+      "chara_web_id": 4927,
+      "gametora": "101001-taiki-shuttle",
+      "id": 101001,
+      "title": "[Wild Frontier]",
+      "character_web_id": 4927,
+      "character_name": "Taiki Shuttle"
+    },
+    {
+      "chara_game_id": 1010,
+      "chara_web_id": 4927,
+      "gametora": "101002-taiki-shuttle",
+      "id": 101002,
+      "title": "[Bubblegum ☆ Memories]",
+      "character_web_id": 4927,
+      "character_name": "Taiki Shuttle"
+    },
+    {
+      "chara_game_id": 1010,
+      "chara_web_id": 4927,
+      "gametora": "101003-taiki-shuttle",
+      "id": 101003,
+      "title": "[Baa Baa Patisserie]",
+      "character_web_id": 4927,
+      "character_name": "Taiki Shuttle"
+    },
+    {
+      "chara_game_id": 1011,
+      "chara_web_id": 4939,
+      "gametora": "101101-grass-wonder",
+      "id": 101101,
+      "title": "[Rock​-​piercing Blue]",
+      "character_web_id": 4939,
+      "character_name": "Grass Wonder"
+    },
+    {
+      "chara_game_id": 1011,
+      "chara_web_id": 4939,
+      "gametora": "101102-grass-wonder",
+      "id": 101102,
+      "title": "[Saint Jade Healer]",
+      "character_web_id": 4939,
+      "character_name": "Grass Wonder"
+    },
+    {
+      "chara_game_id": 1011,
+      "chara_web_id": 4939,
+      "gametora": "101103-grass-wonder",
+      "id": 101103,
+      "title": "[Honor of the Azure Flame]",
+      "character_web_id": 4939,
+      "character_name": "Grass Wonder"
+    },
+    {
+      "chara_game_id": 1012,
+      "chara_web_id": 4951,
+      "gametora": "101201-hishi-amazon",
+      "id": 101201,
+      "title": "[Amazoness Lapis]",
+      "character_web_id": 4951,
+      "character_name": "Hishi Amazon"
+    },
+    {
+      "chara_game_id": 1012,
+      "chara_web_id": 4951,
+      "gametora": "101202-hishi-amazon",
+      "id": 101202,
+      "title": "[Hungry Veil]",
+      "character_web_id": 4951,
+      "character_name": "Hishi Amazon"
+    },
+    {
+      "chara_game_id": 1013,
+      "chara_web_id": 4962,
+      "gametora": "101301-mejiro-mcqueen",
+      "id": 101301,
+      "title": "[Elegance Line]",
+      "character_web_id": 4962,
+      "character_name": "Mejiro McQueen"
+    },
+    {
+      "chara_game_id": 1013,
+      "chara_web_id": 4962,
+      "gametora": "101302-mejiro-mcqueen",
+      "id": 101302,
+      "title": "[End of Sky]",
+      "character_web_id": 4962,
+      "character_name": "Mejiro McQueen"
+    },
+    {
+      "chara_game_id": 1013,
+      "chara_web_id": 4962,
+      "gametora": "101303-mejiro-mcqueen",
+      "id": 101303,
+      "title": "[Fair Lady of the Waves]",
+      "character_web_id": 4962,
+      "character_name": "Mejiro McQueen"
+    },
+    {
+      "chara_game_id": 1014,
+      "chara_web_id": 4974,
+      "gametora": "101401-el-condor-pasa",
+      "id": 101401,
+      "title": "[El ☆ Numero 1]",
+      "character_web_id": 4974,
+      "character_name": "El Condor Pasa"
+    },
+    {
+      "chara_game_id": 1014,
+      "chara_web_id": 4974,
+      "gametora": "101402-el-condor-pasa",
+      "id": 101402,
+      "title": "[Kukulkan Monk]",
+      "character_web_id": 4974,
+      "character_name": "El Condor Pasa"
+    },
+    {
+      "chara_game_id": 1015,
+      "chara_web_id": 4986,
+      "gametora": "101501-tm-opera-o",
+      "id": 101501,
+      "title": "[O Sole So]",
+      "character_web_id": 4986,
+      "character_name": "T.M. Opera O"
+    },
+    {
+      "chara_game_id": 1015,
+      "chara_web_id": 4986,
+      "gametora": "101502-tm-opera-o",
+      "id": 101502,
+      "title": "[Blue Dazzle]",
+      "character_web_id": 4986,
+      "character_name": "T.M. Opera O"
+    },
+    {
+      "chara_game_id": 1016,
+      "chara_web_id": 4997,
+      "gametora": "101601-narita-brian",
+      "id": 101601,
+      "title": "[Maverick]",
+      "character_web_id": 4997,
+      "character_name": "Narita Brian"
+    },
+    {
+      "chara_game_id": 1016,
+      "chara_web_id": 4997,
+      "gametora": "101602-narita-brian",
+      "id": 101602,
+      "title": "[Hungry Wolf]",
+      "character_web_id": 4997,
+      "character_name": "Narita Brian"
+    },
+    {
+      "chara_game_id": 1017,
+      "chara_web_id": 5009,
+      "gametora": "101701-symboli-rudolf",
+      "id": 101701,
+      "title": "[Road of Emperor]",
+      "character_web_id": 5009,
+      "character_name": "Symboli Rudolf"
+    },
+    {
+      "chara_game_id": 1017,
+      "chara_web_id": 5009,
+      "gametora": "101702-symboli-rudolf",
+      "id": 101702,
+      "title": "[Archer of the White Moon]",
+      "character_web_id": 5009,
+      "character_name": "Symboli Rudolf"
+    },
+    {
+      "chara_game_id": 1017,
+      "chara_web_id": 5009,
+      "gametora": "101703-symboli-rudolf",
+      "id": 101703,
+      "title": "[Adamant Sovereign]",
+      "character_web_id": 5009,
+      "character_name": "Symboli Rudolf"
+    },
+    {
+      "chara_game_id": 1018,
+      "chara_web_id": 5021,
+      "gametora": "101801-air-groove",
+      "id": 101801,
+      "title": "[Empress Road]",
+      "character_web_id": 5021,
+      "character_name": "Air Groove"
+    },
+    {
+      "chara_game_id": 1018,
+      "chara_web_id": 5021,
+      "gametora": "101802-air-groove",
+      "id": 101802,
+      "title": "[Quercus Civilis]",
+      "character_web_id": 5021,
+      "character_name": "Air Groove"
+    },
+    {
+      "chara_game_id": 1018,
+      "chara_web_id": 5021,
+      "gametora": "101803-air-groove",
+      "id": 101803,
+      "title": "[Eternal Hekateia]",
+      "character_web_id": 5021,
+      "character_name": "Air Groove"
+    },
+    {
+      "chara_game_id": 1019,
+      "chara_web_id": 5033,
+      "gametora": "101901-agnes-digital",
+      "id": 101901,
+      "title": "[Super Express! Full Color Special]",
+      "character_web_id": 5033,
+      "character_name": "Agnes Digital"
+    },
+    {
+      "chara_game_id": 1019,
+      "chara_web_id": 5033,
+      "gametora": "101902-agnes-digital",
+      "id": 101902,
+      "title": "[Agnes​♡​Jiangshi]",
+      "character_web_id": 5033,
+      "character_name": "Agnes Digital"
+    },
+    {
+      "chara_game_id": 1020,
+      "chara_web_id": 5044,
+      "gametora": "102001-seiun-sky",
+      "id": 102001,
+      "title": "[Blue Cloud Thumbing]",
+      "character_web_id": 5044,
+      "character_name": "Seiun Sky"
+    },
+    {
+      "chara_game_id": 1020,
+      "chara_web_id": 5044,
+      "gametora": "102002-seiun-sky",
+      "id": 102002,
+      "title": "[Soirée de Chaton]",
+      "character_web_id": 5044,
+      "character_name": "Seiun Sky"
+    },
+    {
+      "chara_game_id": 1020,
+      "chara_web_id": 5044,
+      "gametora": "102003-seiun-sky",
+      "id": 102003,
+      "title": "[Shoreline Whimsy in Orange]",
+      "character_web_id": 5044,
+      "character_name": "Seiun Sky"
+    },
+    {
+      "chara_game_id": 1021,
+      "chara_web_id": 5055,
+      "gametora": "102101-tamamo-cross",
+      "id": 102101,
+      "title": "[With Lightning Speed]",
+      "character_web_id": 5055,
+      "character_name": "Tamamo Cross"
+    },
+    {
+      "chara_game_id": 1021,
+      "chara_web_id": 5055,
+      "gametora": "102102-tamamo-cross",
+      "id": 102102,
+      "title": "[Ferocious Thunder]",
+      "character_web_id": 5055,
+      "character_name": "Tamamo Cross"
+    },
+    {
+      "chara_game_id": 1022,
+      "chara_web_id": 5066,
+      "gametora": "102201-fine-motion",
+      "id": 102201,
+      "title": "[Noble Seamair]",
+      "character_web_id": 5066,
+      "character_name": "Fine Motion"
+    },
+    {
+      "chara_game_id": 1022,
+      "chara_web_id": 5066,
+      "gametora": "102202-fine-motion",
+      "id": 102202,
+      "title": "[Titania]",
+      "character_web_id": 5066,
+      "character_name": "Fine Motion"
+    },
+    {
+      "chara_game_id": 1022,
+      "chara_web_id": 5066,
+      "gametora": "102203-fine-motion",
+      "id": 102203,
+      "title": "[Radiant Noodle Splendor Saga]",
+      "character_web_id": 5066,
+      "character_name": "Fine Motion"
+    },
+    {
+      "chara_game_id": 1023,
+      "chara_web_id": 5077,
+      "gametora": "102301-biwa-hayahide",
+      "id": 102301,
+      "title": "[pf​.​Victory Formula​.​.​.]",
+      "character_web_id": 5077,
+      "character_name": "Biwa Hayahide"
+    },
+    {
+      "chara_game_id": 1023,
+      "chara_web_id": 5077,
+      "gametora": "102302-biwa-hayahide",
+      "id": 102302,
+      "title": "[Noel Rouge Carol]",
+      "character_web_id": 5077,
+      "character_name": "Biwa Hayahide"
+    },
+    {
+      "chara_game_id": 1023,
+      "chara_web_id": 5077,
+      "gametora": "102303-biwa-hayahide",
+      "id": 102303,
+      "title": "[Engineered Victory]",
+      "character_web_id": 5077,
+      "character_name": "Biwa Hayahide"
+    },
+    {
+      "chara_game_id": 1024,
+      "chara_web_id": 5088,
+      "gametora": "102401-mayano-top-gun",
+      "id": 102401,
+      "title": "[Scramble ☆ Zone]",
+      "character_web_id": 5088,
+      "character_name": "Mayano Top Gun"
+    },
+    {
+      "chara_game_id": 1024,
+      "chara_web_id": 5088,
+      "gametora": "102402-mayano-top-gun",
+      "id": 102402,
+      "title": "[Sunlight Bouquet]",
+      "character_web_id": 5088,
+      "character_name": "Mayano Top Gun"
+    },
+    {
+      "chara_game_id": 1024,
+      "chara_web_id": 5088,
+      "gametora": "102403-mayano-top-gun",
+      "id": 102403,
+      "title": "[Rocking​☆​MewMeow]",
+      "character_web_id": 5088,
+      "character_name": "Mayano Top Gun"
+    },
+    {
+      "chara_game_id": 1025,
+      "chara_web_id": 5100,
+      "gametora": "102501-manhattan-cafe",
+      "id": 102501,
+      "title": "[Creeping Black]",
+      "character_web_id": 5100,
+      "character_name": "Manhattan Cafe"
+    },
+    {
+      "chara_game_id": 1025,
+      "chara_web_id": 5100,
+      "gametora": "102502-manhattan-cafe",
+      "id": 102502,
+      "title": "[Willow​-​Green Evening]",
+      "character_web_id": 5100,
+      "character_name": "Manhattan Cafe"
+    },
+    {
+      "chara_game_id": 1025,
+      "chara_web_id": 5100,
+      "gametora": "102503-manhattan-cafe",
+      "id": 102503,
+      "title": "[Ethereal Rose]",
+      "character_web_id": 5100,
+      "character_name": "Manhattan Cafe"
+    },
+    {
+      "chara_game_id": 1026,
+      "chara_web_id": 5111,
+      "gametora": "102601-mihono-bourbon",
+      "id": 102601,
+      "title": "[MB​-​19890425]",
+      "character_web_id": 5111,
+      "character_name": "Mihono Bourbon"
+    },
+    {
+      "chara_game_id": 1026,
+      "chara_web_id": 5111,
+      "gametora": "102602-mihono-bourbon",
+      "id": 102602,
+      "title": "[Code Glaçage]",
+      "character_web_id": 5111,
+      "character_name": "Mihono Bourbon"
+    },
+    {
+      "chara_game_id": 1027,
+      "chara_web_id": 5122,
+      "gametora": "102701-mejiro-ryan",
+      "id": 102701,
+      "title": "[Straight Line]",
+      "character_web_id": 5122,
+      "character_name": "Mejiro Ryan"
+    },
+    {
+      "chara_game_id": 1027,
+      "chara_web_id": 5122,
+      "gametora": "102702-mejiro-ryan",
+      "id": 102702,
+      "title": "[Marguerite​・​Latte]",
+      "character_web_id": 5122,
+      "character_name": "Mejiro Ryan"
+    },
+    {
+      "chara_game_id": 1028,
+      "chara_web_id": 5134,
+      "gametora": "102801-hishi-akebono",
+      "id": 102801,
+      "title": "[Bono ☆ Alla Moda]",
+      "character_web_id": 5134,
+      "character_name": "Hishi Akebono"
+    },
+    {
+      "chara_game_id": 1028,
+      "chara_web_id": 5134,
+      "gametora": "102802-hishi-akebono",
+      "id": 102802,
+      "title": "[Magic Night Garland]",
+      "character_web_id": 5134,
+      "character_name": "Hishi Akebono"
+    },
+    {
+      "chara_game_id": 1029,
+      "chara_web_id": 5145,
+      "gametora": "102901-yukino-bijin",
+      "id": 102901,
+      "title": "[Cute Sweet Flower of Mutsu]",
+      "character_web_id": 5145,
+      "character_name": "Yukino Bijin"
+    },
+    {
+      "chara_game_id": 1029,
+      "chara_web_id": 5145,
+      "gametora": "102902-yukino-bijin",
+      "id": 102902,
+      "title": "[Snowy Girl of Tea and Cake]",
+      "character_web_id": 5145,
+      "character_name": "Yukino Bijin"
+    },
+    {
+      "chara_game_id": 1029,
+      "chara_web_id": 5145,
+      "gametora": "102903-yukino-bijin",
+      "id": 102903,
+      "title": "[Hail the Harvest Princess]",
+      "character_web_id": 5145,
+      "character_name": "Yukino Bijin"
+    },
+    {
+      "chara_game_id": 1030,
+      "chara_web_id": 5156,
+      "gametora": "103001-rice-shower",
+      "id": 103001,
+      "title": "[Rose Dream]",
+      "character_web_id": 5156,
+      "character_name": "Rice Shower"
+    },
+    {
+      "chara_game_id": 1030,
+      "chara_web_id": 5156,
+      "gametora": "103002-rice-shower",
+      "id": 103002,
+      "title": "[Make up Vampire!]",
+      "character_web_id": 5156,
+      "character_name": "Rice Shower"
+    },
+    {
+      "chara_game_id": 1030,
+      "chara_web_id": 5156,
+      "gametora": "103003-rice-shower",
+      "id": 103003,
+      "title": "[Yummy Dreamy Fairy]",
+      "character_web_id": 5156,
+      "character_name": "Rice Shower"
+    },
+    {
+      "chara_game_id": 1031,
+      "chara_web_id": 5168,
+      "gametora": "103101-ines-fujin",
+      "id": 103101,
+      "title": "[All​-​time Fever]",
+      "character_web_id": 5168,
+      "character_name": "Ines Fujin"
+    },
+    {
+      "chara_game_id": 1031,
+      "chara_web_id": 5168,
+      "gametora": "103102-ines-fujin",
+      "id": 103102,
+      "title": "[MELTY GIFT]",
+      "character_web_id": 5168,
+      "character_name": "Ines Fujin"
+    },
+    {
+      "chara_game_id": 1031,
+      "chara_web_id": 5168,
+      "gametora": "103103-ines-fujin",
+      "id": 103103,
+      "title": "[Hello Hello Island]",
+      "character_web_id": 5168,
+      "character_name": "Ines Fujin"
+    },
+    {
+      "chara_game_id": 1032,
+      "chara_web_id": 5179,
+      "gametora": "103201-agnes-tachyon",
+      "id": 103201,
+      "title": "[Tach​-​nology]",
+      "character_web_id": 5179,
+      "character_name": "Agnes Tachyon"
+    },
+    {
+      "chara_game_id": 1032,
+      "chara_web_id": 5179,
+      "gametora": "103202-agnes-tachyon",
+      "id": 103202,
+      "title": "[Lunatic Lab]",
+      "character_web_id": 5179,
+      "character_name": "Agnes Tachyon"
+    },
+    {
+      "chara_game_id": 1032,
+      "chara_web_id": 5179,
+      "gametora": "103203-agnes-tachyon",
+      "id": 103203,
+      "title": "[Σ Experiment]",
+      "character_web_id": 5179,
+      "character_name": "Agnes Tachyon"
+    },
+    {
+      "chara_game_id": 1033,
+      "chara_web_id": 5191,
+      "gametora": "103301-admire-vega",
+      "id": 103301,
+      "title": "[Starry Nocturne]",
+      "character_web_id": 5191,
+      "character_name": "Admire Vega"
+    },
+    {
+      "chara_game_id": 1033,
+      "chara_web_id": 5191,
+      "gametora": "103302-admire-vega",
+      "id": 103302,
+      "title": "[Glacialis Vega]",
+      "character_web_id": 5191,
+      "character_name": "Admire Vega"
+    },
+    {
+      "chara_game_id": 1034,
+      "chara_web_id": 5202,
+      "gametora": "103401-inari-one",
+      "id": 103401,
+      "title": "[Inari Yukari Edomurasaki]",
+      "character_web_id": 5202,
+      "character_name": "Inari One"
+    },
+    {
+      "chara_game_id": 1034,
+      "chara_web_id": 5202,
+      "gametora": "103402-inari-one",
+      "id": 103402,
+      "title": "[Fields of Gold]",
+      "character_web_id": 5202,
+      "character_name": "Inari One"
+    },
+    {
+      "chara_game_id": 1035,
+      "chara_web_id": 5213,
+      "gametora": "103501-winning-ticket",
+      "id": 103501,
+      "title": "[Go To Winning!]",
+      "character_web_id": 5213,
+      "character_name": "Winning Ticket"
+    },
+    {
+      "chara_game_id": 1035,
+      "chara_web_id": 5213,
+      "gametora": "103502-winning-ticket",
+      "id": 103502,
+      "title": "[Dream Deliverer]",
+      "character_web_id": 5213,
+      "character_name": "Winning Ticket"
+    },
+    {
+      "chara_game_id": 1035,
+      "chara_web_id": 5213,
+      "gametora": "103503-winning-ticket",
+      "id": 103503,
+      "title": "[Glorious Coat]",
+      "character_web_id": 5213,
+      "character_name": "Winning Ticket"
+    },
+    {
+      "chara_game_id": 1036,
+      "chara_web_id": 5225,
+      "gametora": "103601-air-shakur",
+      "id": 103601,
+      "title": "[[unsigned]]",
+      "character_web_id": 5225,
+      "character_name": "Air Shakur"
+    },
+    {
+      "chara_game_id": 1036,
+      "chara_web_id": 5225,
+      "gametora": "103602-air-shakur",
+      "id": 103602,
+      "title": "[Belphegor​'​s Prime]",
+      "character_web_id": 5225,
+      "character_name": "Air Shakur"
+    },
+    {
+      "chara_game_id": 1037,
+      "chara_web_id": 5236,
+      "gametora": "103701-eishin-flash",
+      "id": 103701,
+      "title": "[Meisterschaft]",
+      "character_web_id": 5236,
+      "character_name": "Eishin Flash"
+    },
+    {
+      "chara_game_id": 1037,
+      "chara_web_id": 5236,
+      "gametora": "103702-eishin-flash",
+      "id": 103702,
+      "title": "[Collect​・​Chocolatier]",
+      "character_web_id": 5236,
+      "character_name": "Eishin Flash"
+    },
+    {
+      "chara_game_id": 1037,
+      "chara_web_id": 5236,
+      "gametora": "103703-eishin-flash",
+      "id": 103703,
+      "title": "[Reines Plätschern]",
+      "character_web_id": 5236,
+      "character_name": "Eishin Flash"
+    },
+    {
+      "chara_game_id": 1038,
+      "chara_web_id": 5247,
+      "gametora": "103801-curren-chan",
+      "id": 103801,
+      "title": "[Fille Éclair]",
+      "character_web_id": 5247,
+      "character_name": "Curren Chan"
+    },
+    {
+      "chara_game_id": 1038,
+      "chara_web_id": 5247,
+      "gametora": "103802-curren-chan",
+      "id": 103802,
+      "title": "[Ma Chérie]",
+      "character_web_id": 5247,
+      "character_name": "Curren Chan"
+    },
+    {
+      "chara_game_id": 1039,
+      "chara_web_id": 5258,
+      "gametora": "103901-kawakami-princess",
+      "id": 103901,
+      "title": "[Princess of Pink]",
+      "character_web_id": 5258,
+      "character_name": "Kawakami Princess"
+    },
+    {
+      "chara_game_id": 1039,
+      "chara_web_id": 5258,
+      "gametora": "103902-kawakami-princess",
+      "id": 103902,
+      "title": "[Suikan Beauty]",
+      "character_web_id": 5258,
+      "character_name": "Kawakami Princess"
+    },
+    {
+      "chara_game_id": 1040,
+      "chara_web_id": 5269,
+      "gametora": "104001-gold-city",
+      "id": 104001,
+      "title": "[Authentic 1928]",
+      "character_web_id": 5269,
+      "character_name": "Gold City"
+    },
+    {
+      "chara_game_id": 1040,
+      "chara_web_id": 5269,
+      "gametora": "104002-gold-city",
+      "id": 104002,
+      "title": "[Akizakura Danzatrice]",
+      "character_web_id": 5269,
+      "character_name": "Gold City"
+    },
+    {
+      "chara_game_id": 1040,
+      "chara_web_id": 5269,
+      "gametora": "104003-gold-city",
+      "id": 104003,
+      "title": "[Boho Flare]",
+      "character_web_id": 5269,
+      "character_name": "Gold City"
+    },
+    {
+      "chara_game_id": 1041,
+      "chara_web_id": 5280,
+      "gametora": "104101-sakura-bakushin-o",
+      "id": 104101,
+      "title": "[Sakura, Forward!]",
+      "character_web_id": 5280,
+      "character_name": "Sakura Bakushin O"
+    },
+    {
+      "chara_game_id": 1041,
+      "chara_web_id": 5280,
+      "gametora": "104102-sakura-bakushin-o",
+      "id": 104102,
+      "title": "[Red​-​Hot Leader]",
+      "character_web_id": 5280,
+      "character_name": "Sakura Bakushin O"
+    },
+    {
+      "chara_game_id": 1041,
+      "chara_web_id": 5280,
+      "gametora": "104103-sakura-bakushin-o",
+      "id": 104103,
+      "title": "[Spring​-​Thunder Speedster]",
+      "character_web_id": 5280,
+      "character_name": "Sakura Bakushin O"
+    },
+    {
+      "chara_game_id": 1042,
+      "chara_web_id": 5292,
+      "gametora": "104201-seeking-the-pearl",
+      "id": 104201,
+      "title": "[Rocket ☆ Star]",
+      "character_web_id": 5292,
+      "character_name": "Seeking the Pearl"
+    },
+    {
+      "chara_game_id": 1042,
+      "chara_web_id": 5292,
+      "gametora": "104202-seeking-the-pearl",
+      "id": 104202,
+      "title": "[Be​♪​Witched]",
+      "character_web_id": 5292,
+      "character_name": "Seeking the Pearl"
+    },
+    {
+      "chara_game_id": 1043,
+      "chara_web_id": 5303,
+      "gametora": "104301-shinko-windy",
+      "id": 104301,
+      "title": "[Wicked Punk]",
+      "character_web_id": 5303,
+      "character_name": "Shinko Windy"
+    },
+    {
+      "chara_game_id": 1043,
+      "chara_web_id": 5303,
+      "gametora": "104302-shinko-windy",
+      "id": 104302,
+      "title": "[Chomp​-​Chomp ☆ Scamp]",
+      "character_web_id": 5303,
+      "character_name": "Shinko Windy"
+    },
+    {
+      "chara_game_id": 1044,
+      "chara_web_id": 5314,
+      "gametora": "104401-sweep-tosho",
+      "id": 104401,
+      "title": "[Platanus Witch]",
+      "character_web_id": 5314,
+      "character_name": "Sweep Tosho"
+    },
+    {
+      "chara_game_id": 1044,
+      "chara_web_id": 5314,
+      "gametora": "104402-sweep-tosho",
+      "id": 104402,
+      "title": "[Realize​・​Rune]",
+      "character_web_id": 5314,
+      "character_name": "Sweep Tosho"
+    },
+    {
+      "chara_game_id": 1045,
+      "chara_web_id": 5325,
+      "gametora": "104501-super-creek",
+      "id": 104501,
+      "title": "[Murmuring Stream]",
+      "character_web_id": 5325,
+      "character_name": "Super Creek"
+    },
+    {
+      "chara_game_id": 1045,
+      "chara_web_id": 5325,
+      "gametora": "104502-super-creek",
+      "id": 104502,
+      "title": "[Chiffon Ribbon Mummy]",
+      "character_web_id": 5325,
+      "character_name": "Super Creek"
+    },
+    {
+      "chara_game_id": 1045,
+      "chara_web_id": 5325,
+      "gametora": "104503-super-creek",
+      "id": 104503,
+      "title": "[Flowery Shadow Amongst the Gentle Rain]",
+      "character_web_id": 5325,
+      "character_name": "Super Creek"
+    },
+    {
+      "chara_game_id": 1046,
+      "chara_web_id": 5337,
+      "gametora": "104601-smart-falcon",
+      "id": 104601,
+      "title": "[Absolute ☆ LOVE]",
+      "character_web_id": 5337,
+      "character_name": "Smart Falcon"
+    },
+    {
+      "chara_game_id": 1046,
+      "chara_web_id": 5337,
+      "gametora": "104602-smart-falcon",
+      "id": 104602,
+      "title": "[Twilight Triumph]",
+      "character_web_id": 5337,
+      "character_name": "Smart Falcon"
+    },
+    {
+      "chara_game_id": 1046,
+      "chara_web_id": 5337,
+      "gametora": "104603-smart-falcon",
+      "id": 104603,
+      "title": "[Luminous ☆ Twirler]",
+      "character_web_id": 5337,
+      "character_name": "Smart Falcon"
+    },
+    {
+      "chara_game_id": 1047,
+      "chara_web_id": 5348,
+      "gametora": "104701-zenno-rob-roy",
+      "id": 104701,
+      "title": "[Heroic Author]",
+      "character_web_id": 5348,
+      "character_name": "Zenno Rob Roy"
+    },
+    {
+      "chara_game_id": 1047,
+      "chara_web_id": 5348,
+      "gametora": "104702-zenno-rob-roy",
+      "id": 104702,
+      "title": "[Inlaid Stories]",
+      "character_web_id": 5348,
+      "character_name": "Zenno Rob Roy"
+    },
+    {
+      "chara_game_id": 1048,
+      "chara_web_id": 5360,
+      "gametora": "104801-tosen-jordan",
+      "id": 104801,
+      "title": "[Pop ☆ Joker]",
+      "character_web_id": 5360,
+      "character_name": "Tosen Jordan"
+    },
+    {
+      "chara_game_id": 1048,
+      "chara_web_id": 5360,
+      "gametora": "104802-tosen-jordan",
+      "id": 104802,
+      "title": "[Aurore​☆​Vacances]",
+      "character_web_id": 5360,
+      "character_name": "Tosen Jordan"
+    },
+    {
+      "chara_game_id": 1048,
+      "chara_web_id": 5360,
+      "gametora": "104803-tosen-jordan",
+      "id": 104803,
+      "title": "[Highkey ☆ Hallowed]",
+      "character_web_id": 5360,
+      "character_name": "Tosen Jordan"
+    },
+    {
+      "chara_game_id": 1049,
+      "chara_web_id": 5371,
+      "gametora": "104901-nakayama-festa",
+      "id": 104901,
+      "title": "[Dramatic Turnabout]",
+      "character_web_id": 5371,
+      "character_name": "Nakayama Festa"
+    },
+    {
+      "chara_game_id": 1049,
+      "chara_web_id": 5371,
+      "gametora": "104902-nakayama-festa",
+      "id": 104902,
+      "title": "[Festive Play]",
+      "character_web_id": 5371,
+      "character_name": "Nakayama Festa"
+    },
+    {
+      "chara_game_id": 1050,
+      "chara_web_id": 5382,
+      "gametora": "105001-narita-taishin",
+      "id": 105001,
+      "title": "[Nevertheless]",
+      "character_web_id": 5382,
+      "character_name": "Narita Taishin"
+    },
+    {
+      "chara_game_id": 1050,
+      "chara_web_id": 5382,
+      "gametora": "105002-narita-taishin",
+      "id": 105002,
+      "title": "[Difference Engineer]",
+      "character_web_id": 5382,
+      "character_name": "Narita Taishin"
+    },
+    {
+      "chara_game_id": 1050,
+      "chara_web_id": 5382,
+      "gametora": "105003-narita-taishin",
+      "id": 105003,
+      "title": "[Stray Light Override]",
+      "character_web_id": 5382,
+      "character_name": "Narita Taishin"
+    },
+    {
+      "chara_game_id": 1051,
+      "chara_web_id": 5393,
+      "gametora": "105101-nishino-flower",
+      "id": 105101,
+      "title": "[Tiered Petal]",
+      "character_web_id": 5393,
+      "character_name": "Nishino Flower"
+    },
+    {
+      "chara_game_id": 1051,
+      "chara_web_id": 5393,
+      "gametora": "105102-nishino-flower",
+      "id": 105102,
+      "title": "[Sweet Juneberry]",
+      "character_web_id": 5393,
+      "character_name": "Nishino Flower"
+    },
+    {
+      "chara_game_id": 1052,
+      "chara_web_id": 5404,
+      "gametora": "105201-haru-urara",
+      "id": 105201,
+      "title": "[Uraran First Prize ♪]",
+      "character_web_id": 5404,
+      "character_name": "Haru Urara"
+    },
+    {
+      "chara_game_id": 1052,
+      "chara_web_id": 5404,
+      "gametora": "105202-haru-urara",
+      "id": 105202,
+      "title": "[First Urara ♪ Saku Sakura]",
+      "character_web_id": 5404,
+      "character_name": "Haru Urara"
+    },
+    {
+      "chara_game_id": 1053,
+      "chara_web_id": 5416,
+      "gametora": "105301-bamboo-memory",
+      "id": 105301,
+      "title": "[Ambition of the Black Iron]",
+      "character_web_id": 5416,
+      "character_name": "Bamboo Memory"
+    },
+    {
+      "chara_game_id": 1053,
+      "chara_web_id": 5416,
+      "gametora": "105302-bamboo-memory",
+      "id": 105302,
+      "title": "[Ultra​☆​Marine]",
+      "character_web_id": 5416,
+      "character_name": "Bamboo Memory"
+    },
+    {
+      "chara_game_id": 1054,
+      "chara_web_id": 5428,
+      "gametora": "105401-biko-pegasus",
+      "id": 105401,
+      "title": "[Gale Pegasus Type Zero]",
+      "character_web_id": 5428,
+      "character_name": "Biko Pegasus"
+    },
+    {
+      "chara_game_id": 1055,
+      "chara_web_id": 5440,
+      "gametora": "105501-marvelous-sunday",
+      "id": 105501,
+      "title": "[☆Sparkling​★​Dazzling​☆​Exciting​∞​Marvelous∞]",
+      "character_web_id": 5440,
+      "character_name": "Marvelous Sunday"
+    },
+    {
+      "chara_game_id": 1055,
+      "chara_web_id": 5440,
+      "gametora": "105502-marvelous-sunday",
+      "id": 105502,
+      "title": "[Trick ☆ Ribonetta]",
+      "character_web_id": 5440,
+      "character_name": "Marvelous Sunday"
+    },
+    {
+      "chara_game_id": 1056,
+      "chara_web_id": 5451,
+      "gametora": "105601-matikanefukukitaru",
+      "id": 105601,
+      "title": "[Rising Luck ☆ Flood of Happiness]",
+      "character_web_id": 5451,
+      "character_name": "Matikane​fukukitaru"
+    },
+    {
+      "chara_game_id": 1056,
+      "chara_web_id": 5451,
+      "gametora": "105602-matikanefukukitaru",
+      "id": 105602,
+      "title": "[Good Omen​・​First Storm]",
+      "character_web_id": 5451,
+      "character_name": "Matikane​fukukitaru"
+    },
+    {
+      "chara_game_id": 1057,
+      "chara_web_id": 5623,
+      "gametora": "105701-mr-cb",
+      "id": 105701,
+      "title": "[Clear Bliss]",
+      "character_web_id": 5623,
+      "character_name": "Mr. C.B."
+    },
+    {
+      "chara_game_id": 1057,
+      "chara_web_id": 5623,
+      "gametora": "105702-mr-cb",
+      "id": 105702,
+      "title": "[Dazzling Kabuki Flower]",
+      "character_web_id": 5623,
+      "character_name": "Mr. C.B."
+    },
+    {
+      "chara_game_id": 1058,
+      "chara_web_id": 5463,
+      "gametora": "105801-meisho-doto",
+      "id": 105801,
+      "title": "[Blue​/​Raging]",
+      "character_web_id": 5463,
+      "character_name": "Meisho Doto"
+    },
+    {
+      "chara_game_id": 1058,
+      "chara_web_id": 5463,
+      "gametora": "105802-meisho-doto",
+      "id": 105802,
+      "title": "[Dot​-​o​'​-​Lantern]",
+      "character_web_id": 5463,
+      "character_name": "Meisho Doto"
+    },
+    {
+      "chara_game_id": 1059,
+      "chara_web_id": 5474,
+      "gametora": "105901-mejiro-dober",
+      "id": 105901,
+      "title": "[Twisted Line]",
+      "character_web_id": 5474,
+      "character_name": "Mejiro Dober"
+    },
+    {
+      "chara_game_id": 1059,
+      "chara_web_id": 5474,
+      "gametora": "105902-mejiro-dober",
+      "id": 105902,
+      "title": "[Vacances Saphir]",
+      "character_web_id": 5474,
+      "character_name": "Mejiro Dober"
+    },
+    {
+      "chara_game_id": 1060,
+      "chara_web_id": 5485,
+      "gametora": "106001-nice-nature",
+      "id": 106001,
+      "title": "[Poinsettia Ribbon]",
+      "character_web_id": 5485,
+      "character_name": "Nice Nature"
+    },
+    {
+      "chara_game_id": 1060,
+      "chara_web_id": 5485,
+      "gametora": "106002-nice-nature",
+      "id": 106002,
+      "title": "[RUN​＆​WIN]",
+      "character_web_id": 5485,
+      "character_name": "Nice Nature"
+    },
+    {
+      "chara_game_id": 1060,
+      "chara_web_id": 5485,
+      "gametora": "106003-nice-nature",
+      "id": 106003,
+      "title": "[Converging Wishes]",
+      "character_web_id": 5485,
+      "character_name": "Nice Nature"
+    },
+    {
+      "chara_game_id": 1061,
+      "chara_web_id": 5497,
+      "gametora": "106101-king-halo",
+      "id": 106101,
+      "title": "[King of Emeralds]",
+      "character_web_id": 5497,
+      "character_name": "King Halo"
+    },
+    {
+      "chara_game_id": 1061,
+      "chara_web_id": 5497,
+      "gametora": "106102-king-halo",
+      "id": 106102,
+      "title": "[Noble White Cheer Attire]",
+      "character_web_id": 5497,
+      "character_name": "King Halo"
+    },
+    {
+      "chara_game_id": 1061,
+      "chara_web_id": 5497,
+      "gametora": "106103-king-halo",
+      "id": 106103,
+      "title": "[Evergreen Identity]",
+      "character_web_id": 5497,
+      "character_name": "King Halo"
+    },
+    {
+      "chara_game_id": 1062,
+      "chara_web_id": 5544,
+      "gametora": "106201-matikanetannhauser",
+      "id": 106201,
+      "title": "[Pan​~​Paka​~​Tiru​~​Toto]",
+      "character_web_id": 5544,
+      "character_name": "Matikanetannhauser"
+    },
+    {
+      "chara_game_id": 1062,
+      "chara_web_id": 5544,
+      "gametora": "106202-matikanetannhauser",
+      "id": 106202,
+      "title": "[Blue Turbulence]",
+      "character_web_id": 5544,
+      "character_name": "Matikanetannhauser"
+    },
+    {
+      "chara_game_id": 1063,
+      "chara_web_id": 5554,
+      "gametora": "106301-ikuno-dictus",
+      "id": 106301,
+      "title": "[Mantle of Steel]",
+      "character_web_id": 5554,
+      "character_name": "Ikuno Dictus"
+    },
+    {
+      "chara_game_id": 1063,
+      "chara_web_id": 5554,
+      "gametora": "106302-ikuno-dictus",
+      "id": 106302,
+      "title": "[Strolling an Orderly Path]",
+      "character_web_id": 5554,
+      "character_name": "Ikuno Dictus"
+    },
+    {
+      "chara_game_id": 1064,
+      "chara_web_id": 5564,
+      "gametora": "106401-mejiro-palmer",
+      "id": 106401,
+      "title": "[Line Breakthrough]",
+      "character_web_id": 5564,
+      "character_name": "Mejiro Palmer"
+    },
+    {
+      "chara_game_id": 1064,
+      "chara_web_id": 5564,
+      "gametora": "106402-mejiro-palmer",
+      "id": 106402,
+      "title": "[Warm​-​Hearted Reindeer]",
+      "character_web_id": 5564,
+      "character_name": "Mejiro Palmer"
+    },
+    {
+      "chara_game_id": 1065,
+      "chara_web_id": 5574,
+      "gametora": "106501-daitaku-helios",
+      "id": 106501,
+      "title": "[Fun ☆ Fun ☆ Party Night]",
+      "character_web_id": 5574,
+      "character_name": "Daitaku Helios"
+    },
+    {
+      "chara_game_id": 1065,
+      "chara_web_id": 5574,
+      "gametora": "106502-daitaku-helios",
+      "id": 106502,
+      "title": "[Joyful Jamboree!]",
+      "character_web_id": 5574,
+      "character_name": "Daitaku Helios"
+    },
+    {
+      "chara_game_id": 1066,
+      "chara_web_id": 5584,
+      "gametora": "106601-twin-turbo",
+      "id": 106601,
+      "title": "[Blast Mode! Turbo Engine]",
+      "character_web_id": 5584,
+      "character_name": "Twin Turbo"
+    },
+    {
+      "chara_game_id": 1067,
+      "chara_web_id": 5593,
+      "gametora": "106701-satono-diamond",
+      "id": 106701,
+      "title": "[Natural Brilliance]",
+      "character_web_id": 5593,
+      "character_name": "Satono Diamond"
+    },
+    {
+      "chara_game_id": 1067,
+      "chara_web_id": 5593,
+      "gametora": "106702-satono-diamond",
+      "id": 106702,
+      "title": "[Floral Star​・​Prosperous Green]",
+      "character_web_id": 5593,
+      "character_name": "Satono Diamond"
+    },
+    {
+      "chara_game_id": 1067,
+      "chara_web_id": 5593,
+      "gametora": "106703-satono-diamond",
+      "id": 106703,
+      "title": "[Chevalier Bleu]",
+      "character_web_id": 5593,
+      "character_name": "Satono Diamond"
+    },
+    {
+      "chara_game_id": 1068,
+      "chara_web_id": 5603,
+      "gametora": "106801-kitasan-black",
+      "id": 106801,
+      "title": "[Crowning Ooban]",
+      "character_web_id": 5603,
+      "character_name": "Kitasan Black"
+    },
+    {
+      "chara_game_id": 1068,
+      "chara_web_id": 5603,
+      "gametora": "106802-kitasan-black",
+      "id": 106802,
+      "title": "[Jubilant Star​・​Auspicious Crane]",
+      "character_web_id": 5603,
+      "character_name": "Kitasan Black"
+    },
+    {
+      "chara_game_id": 1068,
+      "chara_web_id": 5603,
+      "gametora": "106803-kitasan-black",
+      "id": 106803,
+      "title": "[Final Bloom]",
+      "character_web_id": 5603,
+      "character_name": "Kitasan Black"
+    },
+    {
+      "chara_game_id": 1069,
+      "chara_web_id": 5509,
+      "gametora": "106901-sakura-chiyono-o",
+      "id": 106901,
+      "title": "[Hinoshita Kaisan​・​Hana Akari]",
+      "character_web_id": 5509,
+      "character_name": "Sakura Chiyono O"
+    },
+    {
+      "chara_game_id": 1069,
+      "chara_web_id": 5509,
+      "gametora": "106902-sakura-chiyono-o",
+      "id": 106902,
+      "title": "[Fleur Enneigée]",
+      "character_web_id": 5509,
+      "character_name": "Sakura Chiyono O"
+    },
+    {
+      "chara_game_id": 1070,
+      "chara_web_id": 5519,
+      "gametora": "107001-sirius-symboli",
+      "id": 107001,
+      "title": "[Féroce]",
+      "character_web_id": 5519,
+      "character_name": "Sirius Symboli"
+    },
+    {
+      "chara_game_id": 1070,
+      "chara_web_id": 5519,
+      "gametora": "107002-sirius-symboli",
+      "id": 107002,
+      "title": "[Louve Stellaire]",
+      "character_web_id": 5519,
+      "character_name": "Sirius Symboli"
+    },
+    {
+      "chara_game_id": 1071,
+      "chara_web_id": 5528,
+      "gametora": "107101-mejiro-ardan",
+      "id": 107101,
+      "title": "[Clinochlore Line]",
+      "character_web_id": 5528,
+      "character_name": "Mejiro Ardan"
+    },
+    {
+      "chara_game_id": 1071,
+      "chara_web_id": 5528,
+      "gametora": "107102-mejiro-ardan",
+      "id": 107102,
+      "title": "[Neige Émeraude]",
+      "character_web_id": 5528,
+      "character_name": "Mejiro Ardan"
+    },
+    {
+      "chara_game_id": 1072,
+      "chara_web_id": 5535,
+      "gametora": "107201-yaeno-muteki",
+      "id": 107201,
+      "title": "[Attack of the Four White Meteors]",
+      "character_web_id": 5535,
+      "character_name": "Yaeno Muteki"
+    },
+    {
+      "chara_game_id": 1072,
+      "chara_web_id": 5535,
+      "gametora": "107202-yaeno-muteki",
+      "id": 107202,
+      "title": "[Black General, Zen]",
+      "character_web_id": 5535,
+      "character_name": "Yaeno Muteki"
+    },
+    {
+      "chara_game_id": 1073,
+      "chara_web_id": 7553,
+      "gametora": "107301-tsurumaru-tsuyoshi",
+      "id": 107301,
+      "title": "[Dream Bold, Stand Tall, Tsuyoshi!]",
+      "character_web_id": 7553,
+      "character_name": "Tsurumaru Tsuyoshi"
+    },
+    {
+      "chara_game_id": 1074,
+      "chara_web_id": 7260,
+      "gametora": "107401-mejiro-bright",
+      "id": 107401,
+      "title": "[Brunissage Line]",
+      "character_web_id": 7260,
+      "character_name": "Mejiro Bright"
+    },
+    {
+      "chara_game_id": 1074,
+      "chara_web_id": 7260,
+      "gametora": "107402-mejiro-bright",
+      "id": 107402,
+      "title": "[Starry Snow Lolita]",
+      "character_web_id": 7260,
+      "character_name": "Mejiro Bright"
+    },
+    {
+      "chara_game_id": 1074,
+      "chara_web_id": 7260,
+      "gametora": "107403-mejiro-bright",
+      "id": 107403,
+      "title": "[Seaside Elegance in Chiffon]",
+      "character_web_id": 7260,
+      "character_name": "Mejiro Bright"
+    },
+    {
+      "chara_game_id": 1075,
+      "chara_web_id": 7817,
+      "gametora": "107501-daring-tact",
+      "id": 107501,
+      "title": "[Regalia of White Light]",
+      "character_web_id": 7817,
+      "character_name": "Daring Tact"
+    },
+    {
+      "chara_game_id": 1076,
+      "chara_web_id": 7515,
+      "gametora": "107601-sakura-laurel",
+      "id": 107601,
+      "title": "[Saisir le Rêve]",
+      "character_web_id": 7515,
+      "character_name": "Sakura Laurel"
+    },
+    {
+      "chara_game_id": 1076,
+      "chara_web_id": 7515,
+      "gametora": "107602-sakura-laurel",
+      "id": 107602,
+      "title": "[Nouvelle Pousse]",
+      "character_web_id": 7515,
+      "character_name": "Sakura Laurel"
+    },
+    {
+      "chara_game_id": 1077,
+      "chara_web_id": 7426,
+      "gametora": "107701-narita-top-road",
+      "id": 107701,
+      "title": "[The Proud Road]",
+      "character_web_id": 7426,
+      "character_name": "Narita Top Road"
+    },
+    {
+      "chara_game_id": 1077,
+      "chara_web_id": 7426,
+      "gametora": "107702-narita-top-road",
+      "id": 107702,
+      "title": "[Celestial Road]",
+      "character_web_id": 7426,
+      "character_name": "Narita Top Road"
+    },
+    {
+      "chara_game_id": 1077,
+      "chara_web_id": 7426,
+      "gametora": "107703-narita-top-road",
+      "id": 107703,
+      "title": "[Bountiful Dragon Broth Saga]",
+      "character_web_id": 7426,
+      "character_name": "Narita Top Road"
+    },
+    {
+      "chara_game_id": 1078,
+      "chara_web_id": 7517,
+      "gametora": "107801-yamanin-zephyr",
+      "id": 107801,
+      "title": "[Fluttertail Spirit]",
+      "character_web_id": 7517,
+      "character_name": "Yamanin Zephyr"
+    },
+    {
+      "chara_game_id": 1078,
+      "chara_web_id": 7517,
+      "gametora": "107802-yamanin-zephyr",
+      "id": 107802,
+      "title": "[Sugary Wind]",
+      "character_web_id": 7517,
+      "character_name": "Yamanin Zephyr"
+    },
+    {
+      "chara_game_id": 1079,
+      "chara_web_id": 10258,
+      "gametora": "107901-furioso",
+      "id": 107901,
+      "title": "[Triumphant Return of the Auspicious Star]",
+      "character_web_id": 10258,
+      "character_name": "Furioso"
+    },
+    {
+      "chara_game_id": 1080,
+      "chara_web_id": 10269,
+      "gametora": "108001-transcend",
+      "id": 108001,
+      "title": "[ZOKU​-​ZOKU GIZMO]",
+      "character_web_id": 10269,
+      "character_name": "Transcend"
+    },
+    {
+      "chara_game_id": 1080,
+      "chara_web_id": 10269,
+      "gametora": "108002-transcend",
+      "id": 108002,
+      "title": "[Twilit Neo​-​Kagura]",
+      "character_web_id": 10269,
+      "character_name": "Transcend"
+    },
+    {
+      "chara_game_id": 1081,
+      "chara_web_id": 10280,
+      "gametora": "108101-espoir-city",
+      "id": 108101,
+      "title": "[Red Devil Gear]",
+      "character_web_id": 10280,
+      "character_name": "Espoir City"
+    },
+    {
+      "chara_game_id": 1082,
+      "chara_web_id": 9909,
+      "gametora": "108201-north-flight",
+      "id": 108201,
+      "title": "[Looking Fly!]",
+      "character_web_id": 9909,
+      "character_name": "North Flight"
+    },
+    {
+      "chara_game_id": 1082,
+      "chara_web_id": 9909,
+      "gametora": "108202-north-flight",
+      "id": 108202,
+      "title": "[Pale​-​Blue Flash]",
+      "character_web_id": 9909,
+      "character_name": "North Flight"
+    },
+    {
+      "chara_game_id": 1083,
+      "chara_web_id": 7730,
+      "gametora": "108301-symboli-kris-s",
+      "id": 108301,
+      "title": "[Onyx Soldier]",
+      "character_web_id": 7730,
+      "character_name": "Symboli Kris S"
+    },
+    {
+      "chara_game_id": 1083,
+      "chara_web_id": 7730,
+      "gametora": "108302-symboli-kris-s",
+      "id": 108302,
+      "title": "[Jetblack Automaton]",
+      "character_web_id": 7730,
+      "character_name": "Symboli Kris S"
+    },
+    {
+      "chara_game_id": 1084,
+      "chara_web_id": 7731,
+      "gametora": "108401-tanino-gimlet",
+      "id": 108401,
+      "title": "[Embodiment of Keravnos]",
+      "character_web_id": 7731,
+      "character_name": "Tanino Gimlet"
+    },
+    {
+      "chara_game_id": 1084,
+      "chara_web_id": 7731,
+      "gametora": "108402-tanino-gimlet",
+      "id": 108402,
+      "title": "[With a Twist]",
+      "character_web_id": 7731,
+      "character_name": "Tanino Gimlet"
+    },
+    {
+      "chara_game_id": 1085,
+      "chara_web_id": 7947,
+      "gametora": "108501-daiichi-ruby",
+      "id": 108501,
+      "title": "[Brilliant Red Gemstone]",
+      "character_web_id": 7947,
+      "character_name": "Daiichi Ruby"
+    },
+    {
+      "chara_game_id": 1085,
+      "chara_web_id": 7947,
+      "gametora": "108502-daiichi-ruby",
+      "id": 108502,
+      "title": "[Flowing Blue]",
+      "character_web_id": 7947,
+      "character_name": "Daiichi Ruby"
+    },
+    {
+      "chara_game_id": 1086,
+      "chara_web_id": 8332,
+      "gametora": "108601-mejiro-ramonu",
+      "id": 108601,
+      "title": "[Onyx Line]",
+      "character_web_id": 8332,
+      "character_name": "Mejiro Ramonu"
+    },
+    {
+      "chara_game_id": 1086,
+      "chara_web_id": 8332,
+      "gametora": "108602-mejiro-ramonu",
+      "id": 108602,
+      "title": "[Untouchable Eden]",
+      "character_web_id": 8332,
+      "character_name": "Mejiro Ramonu"
+    },
+    {
+      "chara_game_id": 1087,
+      "chara_web_id": 7518,
+      "gametora": "108701-aston-machan",
+      "id": 108701,
+      "title": "[Flare]",
+      "character_web_id": 7518,
+      "character_name": "Aston Machan"
+    },
+    {
+      "chara_game_id": 1087,
+      "chara_web_id": 7518,
+      "gametora": "108702-aston-machan",
+      "id": 108702,
+      "title": "[Everlasting Sweet Treat]",
+      "character_web_id": 7518,
+      "character_name": "Aston Machan"
+    },
+    {
+      "chara_game_id": 1088,
+      "chara_web_id": 7519,
+      "gametora": "108801-satono-crown",
+      "id": 108801,
+      "title": "[Emerald Journey]",
+      "character_web_id": 7519,
+      "character_name": "Satono Crown"
+    },
+    {
+      "chara_game_id": 1088,
+      "chara_web_id": 7519,
+      "gametora": "108802-satono-crown",
+      "id": 108802,
+      "title": "[Sunny Island Floral Beauty]",
+      "character_web_id": 7519,
+      "character_name": "Satono Crown"
+    },
+    {
+      "chara_game_id": 1089,
+      "chara_web_id": 7520,
+      "gametora": "108901-cheval-grand",
+      "id": 108901,
+      "title": "[Grand Itinéraire]",
+      "character_web_id": 7520,
+      "character_name": "Cheval Grand"
+    },
+    {
+      "chara_game_id": 1089,
+      "chara_web_id": 7520,
+      "gametora": "108902-cheval-grand",
+      "id": 108902,
+      "title": "[Summer Lull Navy Drop]",
+      "character_web_id": 7520,
+      "character_name": "Cheval Grand"
+    },
+    {
+      "chara_game_id": 1090,
+      "chara_web_id": 10002,
+      "gametora": "109001-verxina",
+      "id": 109001,
+      "title": "[Le Beau Sommet]",
+      "character_web_id": 10002,
+      "character_name": "Verxina"
+    },
+    {
+      "chara_game_id": 1091,
+      "chara_web_id": 10013,
+      "gametora": "109101-vivlos",
+      "id": 109101,
+      "title": "[Voyage Étincelant]",
+      "character_web_id": 10013,
+      "character_name": "Vivlos"
+    },
+    {
+      "chara_game_id": 1091,
+      "chara_web_id": 10013,
+      "gametora": "109102-vivlos",
+      "id": 109102,
+      "title": "[Éclat d​'​été]",
+      "character_web_id": 10013,
+      "character_name": "Vivlos"
+    },
+    {
+      "chara_game_id": 1092,
+      "chara_web_id": 10291,
+      "gametora": "109201-dantsu-flame",
+      "id": 109201,
+      "title": "[Center ◎ Spotlight]",
+      "character_web_id": 10291,
+      "character_name": "Dantsu Flame"
+    },
+    {
+      "chara_game_id": 1093,
+      "chara_web_id": 7948,
+      "gametora": "109301-ksmiracle",
+      "id": 109301,
+      "title": "[Prism]",
+      "character_web_id": 7948,
+      "character_name": "K.S.Miracle"
+    },
+    {
+      "chara_game_id": 1093,
+      "chara_web_id": 7948,
+      "gametora": "109302-ksmiracle",
+      "id": 109302,
+      "title": "[Andante in Autumn Hues]",
+      "character_web_id": 7948,
+      "character_name": "K.S.Miracle"
+    },
+    {
+      "chara_game_id": 1094,
+      "chara_web_id": 8707,
+      "gametora": "109401-jungle-pocket",
+      "id": 109401,
+      "title": "[Ruler​'​s Battle Cry]",
+      "character_web_id": 8707,
+      "character_name": "Jungle Pocket"
+    },
+    {
+      "chara_game_id": 1094,
+      "chara_web_id": 8707,
+      "gametora": "109402-jungle-pocket",
+      "id": 109402,
+      "title": "[Vermilion Head]",
+      "character_web_id": 8707,
+      "character_name": "Jungle Pocket"
+    },
+    {
+      "chara_game_id": 1095,
+      "chara_web_id": 10375,
+      "gametora": "109501-believe",
+      "id": 109501,
+      "title": "[Purity]",
+      "character_web_id": 10375,
+      "character_name": "Believe"
+    },
+    {
+      "chara_game_id": 1096,
+      "chara_web_id": 10302,
+      "gametora": "109601-no-reason",
+      "id": 109601,
+      "title": "[Swift Crimson Armor]",
+      "character_web_id": 10302,
+      "character_name": "No Reason"
+    },
+    {
+      "chara_game_id": 1097,
+      "chara_web_id": 10313,
+      "gametora": "109701-still-in-love",
+      "id": 109701,
+      "title": "[Scarlet Vow Raiment]",
+      "character_web_id": 10313,
+      "character_name": "Still in Love"
+    },
+    {
+      "chara_game_id": 1098,
+      "chara_web_id": 7732,
+      "gametora": "109801-copano-rickey",
+      "id": 109801,
+      "title": "[Yin​-​yang Bagua ☆ Lucky Costume]",
+      "character_web_id": 7732,
+      "character_name": "Copano Rickey"
+    },
+    {
+      "chara_game_id": 1098,
+      "chara_web_id": 7732,
+      "gametora": "109802-copano-rickey",
+      "id": 109802,
+      "title": "[Dazzling ☆ Lucky Wear]",
+      "character_web_id": 7732,
+      "character_name": "Copano Rickey"
+    },
+    {
+      "chara_game_id": 1099,
+      "chara_web_id": 7878,
+      "gametora": "109901-hokko-tarumae",
+      "id": 109901,
+      "title": "[Star​・​Light​・​Ship]",
+      "character_web_id": 7878,
+      "character_name": "Hokko Tarumae"
+    },
+    {
+      "chara_game_id": 1099,
+      "chara_web_id": 7878,
+      "gametora": "109902-hokko-tarumae",
+      "id": 109902,
+      "title": "[Pastel Marine Locodol]",
+      "character_web_id": 7878,
+      "character_name": "Hokko Tarumae"
+    },
+    {
+      "chara_game_id": 1100,
+      "chara_web_id": 7879,
+      "gametora": "110001-wonder-acute",
+      "id": 110001,
+      "title": "[Butterfly Sting]",
+      "character_web_id": 7879,
+      "character_name": "Wonder Acute"
+    },
+    {
+      "chara_game_id": 1100,
+      "chara_web_id": 7879,
+      "gametora": "110002-wonder-acute",
+      "id": 110002,
+      "title": "[Soft Light​・​Hot Spring Scent]",
+      "character_web_id": 7879,
+      "character_name": "Wonder Acute"
+    },
+    {
+      "chara_game_id": 1102,
+      "chara_web_id": 9808,
+      "gametora": "110201-sounds-of-earth",
+      "id": 110201,
+      "title": "[Ritmo Della Terra]",
+      "character_web_id": 9808,
+      "character_name": "Sounds of Earth"
+    },
+    {
+      "chara_game_id": 1102,
+      "chara_web_id": 9808,
+      "gametora": "110202-sounds-of-earth",
+      "id": 110202,
+      "title": "[Sonata alla Menta]",
+      "character_web_id": 9808,
+      "character_name": "Sounds of Earth"
+    },
+    {
+      "chara_game_id": 1103,
+      "chara_web_id": 10105,
+      "gametora": "110301-royce-and-royce",
+      "id": 110301,
+      "title": "[Inspiring Genius]",
+      "character_web_id": 10105,
+      "character_name": "Royce and Royce"
+    },
+    {
+      "chara_game_id": 1104,
+      "chara_web_id": 8719,
+      "gametora": "110401-katsuragi-ace",
+      "id": 110401,
+      "title": "[Dragon Rising to the Top]",
+      "character_web_id": 8719,
+      "character_name": "Katsuragi Ace"
+    },
+    {
+      "chara_game_id": 1104,
+      "chara_web_id": 8719,
+      "gametora": "110402-katsuragi-ace",
+      "id": 110402,
+      "title": "[Pen Name: Ink Dragon]",
+      "character_web_id": 8719,
+      "character_name": "Katsuragi Ace"
+    },
+    {
+      "chara_game_id": 1105,
+      "chara_web_id": 8730,
+      "gametora": "110501-neo-universe",
+      "id": 110501,
+      "title": "[Universe​-​Naut]",
+      "character_web_id": 8730,
+      "character_name": "Neo Universe"
+    },
+    {
+      "chara_game_id": 1105,
+      "chara_web_id": 8730,
+      "gametora": "110502-neo-universe",
+      "id": 110502,
+      "title": "[Like “ZEER”]",
+      "character_web_id": 8730,
+      "character_name": "Neo Universe"
+    },
+    {
+      "chara_game_id": 1106,
+      "chara_web_id": 8739,
+      "gametora": "110601-hishi-miracle",
+      "id": 110601,
+      "title": "[Miracle Make​-​up!]",
+      "character_web_id": 8739,
+      "character_name": "Hishi Miracle"
+    },
+    {
+      "chara_game_id": 1106,
+      "chara_web_id": 8739,
+      "gametora": "110602-hishi-miracle",
+      "id": 110602,
+      "title": "[Happy Little Notes]",
+      "character_web_id": 8739,
+      "character_name": "Hishi Miracle"
+    },
+    {
+      "chara_game_id": 1107,
+      "chara_web_id": 8748,
+      "gametora": "110701-tap-dance-city",
+      "id": 110701,
+      "title": "[GLITTER!]",
+      "character_web_id": 8748,
+      "character_name": "Tap Dance City"
+    },
+    {
+      "chara_game_id": 1107,
+      "chara_web_id": 8748,
+      "gametora": "110702-tap-dance-city",
+      "id": 110702,
+      "title": "[Tap! Tap! Tap!]",
+      "character_web_id": 8748,
+      "character_name": "Tap Dance City"
+    },
+    {
+      "chara_game_id": 1108,
+      "chara_web_id": 9928,
+      "gametora": "110801-duramente",
+      "id": 110801,
+      "title": "[Red in Black]",
+      "character_web_id": 9928,
+      "character_name": "Duramente"
+    },
+    {
+      "chara_game_id": 1108,
+      "chara_web_id": 9928,
+      "gametora": "110802-duramente",
+      "id": 110802,
+      "title": "[Claret Nosferatu]",
+      "character_web_id": 9928,
+      "character_name": "Duramente"
+    },
+    {
+      "chara_game_id": 1109,
+      "chara_web_id": 10209,
+      "gametora": "110901-rhein-kraft",
+      "id": 110901,
+      "title": "[Dream Successor]",
+      "character_web_id": 10209,
+      "character_name": "Rhein Kraft"
+    },
+    {
+      "chara_game_id": 1109,
+      "chara_web_id": 10209,
+      "gametora": "110902-rhein-kraft",
+      "id": 110902,
+      "title": "[Eternal Fairytale]",
+      "character_web_id": 10209,
+      "character_name": "Rhein Kraft"
+    },
+    {
+      "chara_game_id": 1110,
+      "chara_web_id": 10176,
+      "gametora": "111001-cesario",
+      "id": 111001,
+      "title": "[Future Weaver]",
+      "character_web_id": 10176,
+      "character_name": "Cesario"
+    },
+    {
+      "chara_game_id": 1110,
+      "chara_web_id": 10176,
+      "gametora": "111002-cesario",
+      "id": 111002,
+      "title": "[Twinbell Queen]",
+      "character_web_id": 10176,
+      "character_name": "Cesario"
+    },
+    {
+      "chara_game_id": 1111,
+      "chara_web_id": 10220,
+      "gametora": "111101-air-messiah",
+      "id": 111101,
+      "title": "[Inherited Hope]",
+      "character_web_id": 10220,
+      "character_name": "Air Messiah"
+    },
+    {
+      "chara_game_id": 1111,
+      "chara_web_id": 10220,
+      "gametora": "111102-air-messiah",
+      "id": 111102,
+      "title": "[On the Wings of Dreams]",
+      "character_web_id": 10220,
+      "character_name": "Air Messiah"
+    },
+    {
+      "chara_game_id": 1112,
+      "chara_web_id": 10231,
+      "gametora": "111201-daring-heart",
+      "id": 111201,
+      "title": "[Daring Darling!]",
+      "character_web_id": 10231,
+      "character_name": "Daring Heart"
+    },
+    {
+      "chara_game_id": 1113,
+      "chara_web_id": 10377,
+      "gametora": "111301-fusaichi-pandora",
+      "id": 111301,
+      "title": "[Assorted Cuteness♡]",
+      "character_web_id": 10377,
+      "character_name": "Fusaichi Pandora"
+    },
+    {
+      "chara_game_id": 1113,
+      "chara_web_id": 10377,
+      "gametora": "111302-fusaichi-pandora",
+      "id": 111302,
+      "title": "[Snatchin' Hearts ♡]",
+      "character_web_id": 10377,
+      "character_name": "Fusaichi Pandora"
+    },
+    {
+      "chara_game_id": 1114,
+      "chara_web_id": 10374,
+      "gametora": "111401-buena-vista",
+      "id": 111401,
+      "title": "[Heroína Inocente]",
+      "character_web_id": 10374,
+      "character_name": "Buena Vista"
+    },
+    {
+      "chara_game_id": 1115,
+      "chara_web_id": 10325,
+      "gametora": "111501-orfevre",
+      "id": 111501,
+      "title": "[Total Dominion]",
+      "character_web_id": 10325,
+      "character_name": "Orfevre"
+    },
+    {
+      "chara_game_id": 1116,
+      "chara_web_id": 10337,
+      "gametora": "111601-gentildonna",
+      "id": 111601,
+      "title": "[Regina dei Fiori]",
+      "character_web_id": 10337,
+      "character_name": "Gentildonna"
+    },
+    {
+      "chara_game_id": 1116,
+      "chara_web_id": 10337,
+      "gametora": "111602-gentildonna",
+      "id": 111602,
+      "title": "[La dama perfetta]",
+      "character_web_id": 10337,
+      "character_name": "Gentildonna"
+    },
+    {
+      "chara_game_id": 1117,
+      "chara_web_id": 10348,
+      "gametora": "111701-win-variation",
+      "id": 111701,
+      "title": "[Dramatic Tutu]",
+      "character_web_id": 10348,
+      "character_name": "Win Variation"
+    },
+    {
+      "chara_game_id": 1118,
+      "chara_web_id": 10395,
+      "gametora": "111801-admire-groove",
+      "id": 111801,
+      "title": "[Glacial Queen]",
+      "character_web_id": 10395,
+      "character_name": "Admire Groove"
+    },
+    {
+      "chara_game_id": 1119,
+      "chara_web_id": 10373,
+      "gametora": "111901-dream-journey",
+      "id": 111901,
+      "title": "[Dreamland Memento]",
+      "character_web_id": 10373,
+      "character_name": "Dream Journey"
+    },
+    {
+      "chara_game_id": 1119,
+      "chara_web_id": 10373,
+      "gametora": "111902-dream-journey",
+      "id": 111902,
+      "title": "[Snow​-​White Dream Road]",
+      "character_web_id": 10373,
+      "character_name": "Dream Journey"
+    },
+    {
+      "chara_game_id": 1120,
+      "chara_web_id": 10372,
+      "gametora": "112001-calstone-light-o",
+      "id": 112001,
+      "title": "[One True Path]",
+      "character_web_id": 10372,
+      "character_name": "Calstone Light O"
+    },
+    {
+      "chara_game_id": 1121,
+      "chara_web_id": 10371,
+      "gametora": "112101-durandal",
+      "id": 112101,
+      "title": "[Chevalier Fidèle]",
+      "character_web_id": 10371,
+      "character_name": "Durandal"
+    },
+    {
+      "chara_game_id": 1121,
+      "chara_web_id": 10371,
+      "gametora": "112102-durandal",
+      "id": 112102,
+      "title": "[Décoration Sacrée]",
+      "character_web_id": 10371,
+      "character_name": "Durandal"
+    },
+    {
+      "chara_game_id": 1124,
+      "chara_web_id": 10376,
+      "gametora": "112401-bubble-gum-fellow",
+      "id": 112401,
+      "title": "[POPPING!]",
+      "character_web_id": 10376,
+      "character_name": "Bubble Gum Fellow"
+    },
+    {
+      "chara_game_id": 1124,
+      "chara_web_id": 10376,
+      "gametora": "112402-bubble-gum-fellow",
+      "id": 112402,
+      "title": "[Dawn Light]",
+      "character_web_id": 10376,
+      "character_name": "Bubble Gum Fellow"
+    },
+    {
+      "chara_game_id": 1127,
+      "chara_web_id": 10392,
+      "gametora": "112701-fenomeno",
+      "id": 112701,
+      "title": "[Black Flame of Righteousness]",
+      "character_web_id": 10392,
+      "character_name": "Fenomeno"
+    },
+    {
+      "chara_game_id": 1127,
+      "chara_web_id": 10392,
+      "gametora": "112702-fenomeno",
+      "id": 112702,
+      "title": "[Violet Flame of Fortitude]",
+      "character_web_id": 10392,
+      "character_name": "Fenomeno"
+    },
+    {
+      "chara_game_id": 1129,
+      "chara_web_id": 10391,
+      "gametora": "112901-almond-eye",
+      "id": 112901,
+      "title": "[The Changer]",
+      "character_web_id": 10391,
+      "character_name": "Almond Eye"
+    },
+    {
+      "chara_game_id": 1130,
+      "chara_web_id": 10390,
+      "gametora": "113001-lucky-lilac",
+      "id": 113001,
+      "title": "[Standard of Unyielding Resolve]",
+      "character_web_id": 10390,
+      "character_name": "Lucky Lilac"
+    },
+    {
+      "chara_game_id": 1131,
+      "chara_web_id": 10389,
+      "gametora": "113101-gran-alegria",
+      "id": 113101,
+      "title": "[sMile My Way!]",
+      "character_web_id": 10389,
+      "character_name": "Gran Alegria"
+    },
+    {
+      "chara_game_id": 1132,
+      "chara_web_id": 10388,
+      "gametora": "113201-loves-only-you",
+      "id": 113201,
+      "title": "[9927 Wishes]",
+      "character_web_id": 10388,
+      "character_name": "Loves Only You"
+    },
+    {
+      "chara_game_id": 1132,
+      "chara_web_id": 10388,
+      "gametora": "113202-loves-only-you",
+      "id": 113202,
+      "title": "[Love​-​Linked Aster]",
+      "character_web_id": 10388,
+      "character_name": "Loves Only You"
+    },
+    {
+      "chara_game_id": 1133,
+      "chara_web_id": 10387,
+      "gametora": "113301-chrono-genesis",
+      "id": 113301,
+      "title": "[Prismatic Curator]",
+      "character_web_id": 10387,
+      "character_name": "Chrono Genesis"
+    },
+    {
+      "chara_game_id": 1134,
+      "chara_web_id": 10386,
+      "gametora": "113401-curren-bouquetdor",
+      "id": 113401,
+      "title": "[Couture in Bloom]",
+      "character_web_id": 10386,
+      "character_name": "Curren Bouquetd'or"
+    },
+    {
+      "chara_game_id": 1135,
+      "chara_web_id": 10393,
+      "gametora": "113501-stay-gold",
+      "id": 113501,
+      "title": "[Sunlit Outsider]",
+      "character_web_id": 10393,
+      "character_name": "Stay Gold"
+    },
+    {
+      "chara_game_id": 1136,
+      "chara_web_id": 10396,
+      "gametora": "113601-red-desire",
+      "id": 113601,
+      "title": "[Divine Raiment]",
+      "character_web_id": 10396,
+      "character_name": "Red Desire"
+    },
+    {
+      "chara_game_id": 1137,
+      "chara_web_id": 10400,
+      "gametora": "113701-kiseki",
+      "id": 113701,
+      "title": "[Miracle Author]",
+      "character_web_id": 10400,
+      "character_name": "Kiseki"
+    },
+    {
+      "chara_game_id": 1141,
+      "chara_web_id": 10410,
+      "gametora": "114101-epiphaneia",
+      "id": 114101,
+      "title": "[Fate​'​s Chosen Star]",
+      "character_web_id": 10410,
+      "character_name": "Epiphaneia"
+    },
+    {
+      "chara_game_id": 1143,
+      "chara_web_id": 10408,
+      "gametora": "114301-victoire-pisa",
+      "id": 114301,
+      "title": "[Lueur Angélique]",
+      "character_web_id": 10408,
+      "character_name": "Victoire Pisa"
+    },
+    {
+      "chara_game_id": 1144,
+      "chara_web_id": 10407,
+      "gametora": "114401-rose-kingdom",
+      "id": 114401,
+      "title": "[Éclat de Roseraie]",
+      "character_web_id": 10407,
+      "character_name": "Rose Kingdom"
+    },
+    {
+      "chara_game_id": 1145,
+      "chara_web_id": 10405,
+      "gametora": "114501-rulership",
+      "id": 114501,
+      "title": "[Monochrome GM]",
+      "character_web_id": 10405,
+      "character_name": "Rulership"
+    },
+    {
+      "chara_game_id": 1149,
+      "chara_web_id": 10413,
+      "gametora": "114901-phalaenopsis",
+      "id": 114901,
+      "title": "[Splendor Before Dawn]",
+      "character_web_id": 10413,
+      "character_name": "Phalaenopsis"
+    }
+  ]
+}

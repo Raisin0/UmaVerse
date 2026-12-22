@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color">
+    <title>UmaVerse - Animation Library</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/config.js" defer></script>
+    <script src="js/settings.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="UmaVerse home">
+          <img class="brand-mark" src="assets/ui/Umamusume%20UI%20sprites/utx_ico_item_s_00.png" alt="" aria-hidden="true">
+          <span class="brand-copy">
+            <span class="brand-name">UmaVerse</span>
+            <span class="brand-subtitle">Animation Library</span>
+          </span>
+        </a>
+        <nav class="topbar-actions" aria-label="Main navigation">
+          <a id="library-nav" class="header-nav-link" href="#library" aria-current="page">Library</a>
+          <button id="settings-nav" class="header-nav-link settings-nav-button" type="button" aria-haspopup="dialog" aria-controls="settings-modal" aria-expanded="false">Settings</button>
+          <a class="credits-nav-link" href="#credits-summary">Credits</a>
+        </nav>
+      </header>
+
+      <main id="library" class="training-layout">
+        <section class="training-screen panel" aria-labelledby="roster-title">
+          <header class="training-screen-header">
+            <div class="training-screen-title">
+              <img data-asset="selection.trainingTitle" alt="Training">
+            </div>
+          </header>
+
+          <div class="training-workspace">
+            <button
+              id="character-slot-trigger"
+              class="character-slot-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="archive-selection"
+            >
+              <span class="slot-portrait-frame">
+                <img
+                  id="roulette-empty-image"
+                  alt=""
+                  class="featured-image empty-state-image"
+                  data-asset="selection.rouletteStart"
+                >
+                <img
+                  id="featured-image"
+                  alt=""
+                  class="featured-image"
+                  data-asset="characters.placeholder"
+                >
+                <span class="art-caption">
+                  <img
+                    class="empty-state-shop-icon"
+                    data-asset="icons.shop"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <span id="empty-state-caption">SELECT A TRAINEE !!</span>
+                </span>
+              </span>
+              <span class="slot-character-nameplate">
+                <span id="selection-title" class="slot-character-name">Choose a trainee</span>
+                <span id="selected-outfit" class="selected-outfit">No outfit selected</span>
+                <span id="selection-index" class="selection-index">AWAITING SELECTION</span>
+              </span>
+              <span class="slot-select-action">
+                <span id="slot-action-label">Select Trainee</span>
+              </span>
+            </button>
+
+            <div class="training-record-panel">
+              <section class="outfit-selector" aria-labelledby="outfit-title">
+                <div class="outfit-heading">
+                  <h2 id="outfit-title" class="eyebrow">Available Outfits</h2>
+                  <span id="outfit-count" class="outfit-count">0 outfits</span>
+                </div>
+                <div id="outfit-options" class="outfit-options" role="group" aria-label="Select an outfit"></div>
+              </section>
+
+              <div id="character-details" class="character-details" aria-label="Character details"></div>
+
+              <section class="animation-section" aria-labelledby="animation-title">
+                <h2 id="animation-title" class="eyebrow">Gacha Animation</h2>
+                <div id="video-frame" class="video-frame">
+                  <div class="youtube-player-host"></div>
+                  <div id="video-placeholder" class="video-placeholder" role="status" aria-live="polite">
+                    Select an outfit to watch its animation.
+                  </div>
+                </div>
+                <div class="animation-actions" role="group" aria-label="Additional animation features">
+                  <button class="download-button feature-tile" type="button" disabled>
+                    <span class="feature-tile-icon" aria-hidden="true">?</span>
+                    <span class="feature-tile-label">Download unavailable rn</span>
+                  </button>
+                  <button class="download-button feature-tile" type="button" disabled>
+                    <span class="feature-tile-icon" aria-hidden="true">?</span>
+                    <span class="feature-tile-label">Skill Animation unavailable rn</span>
+                  </button>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <dialog id="archive-selection" class="archive-selection-modal" aria-labelledby="archive-selection-title">
+        <div class="archive-selection-content">
+          <header class="archive-selection-header">
+            <div>
+              <p class="eyebrow">UmaVerse</p>
+              <h2 id="archive-selection-title">Archive Selection</h2>
+            </div>
+            <button id="close-archive-selection" class="modal-close-button" type="button" aria-label="Close character selection">
+              <img data-asset="icons.closeModal" alt="">
+            </button>
+          </header>
+          <p class="archive-selection-instruction">Select a trainee for the Training List.</p>
+          <div id="roster-status" class="roster-status" role="status" hidden></div>
+          <div id="character-grid" class="character-grid" aria-label="Available trainees"></div>
+          <div class="roster-controls">
+            <label class="search-box" for="character-search">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input
+                id="character-search"
+                type="search"
+                placeholder="Search trainees..."
+                autocomplete="off"
+                spellcheck="false"
+              >
+            </label>
+            <p id="roster-count" class="roster-count" aria-live="polite">Loading roster...</p>
+            <button id="surprise-button" class="surprise-button" type="button" disabled>
+              Surprise Me
+            </button>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog id="settings-modal" class="archive-selection-modal settings-modal" aria-labelledby="settings-title">
+        <div class="archive-selection-content">
+          <header class="archive-selection-header">
+            <div>
+              <p class="eyebrow">UmaVerse</p>
+              <h2 id="settings-title">Settings</h2>
+            </div>
+            <button id="close-settings" class="modal-close-button" type="button" aria-label="Close settings">
+              <img data-asset="icons.closeModal" alt="">
+            </button>
+          </header>
+          <p class="archive-selection-instruction">Adjust how the library interface moves and responds.</p>
+          <div class="settings-panel">
+            <section class="settings-group" aria-labelledby="ui-animation-title">
+              <div class="settings-group-copy">
+                <h2 id="ui-animation-title">UI Animations</h2>
+                <p>Enable or disable interface transitions and movement effects.</p>
+              </div>
+              <label class="settings-switch" for="ui-animations-toggle">
+                <span>Enable UI animations</span>
+                <input id="ui-animations-toggle" type="checkbox" checked>
+              </label>
+            </section>
+
+            <section class="settings-group" aria-labelledby="animation-intensity-title">
+              <div class="settings-group-copy">
+                <h2 id="animation-intensity-title">Animation Intensity</h2>
+                <p>Subtle uses less movement and shorter transitions. Normal is the default experience.</p>
+              </div>
+              <label class="settings-select-label" for="animation-intensity">
+                <span>Intensity</span>
+                <select id="animation-intensity">
+                  <option value="subtle">Subtle</option>
+                  <option value="normal" selected>Normal</option>
+                </select>
+              </label>
+            </section>
+
+            <section class="settings-group" aria-labelledby="reduced-motion-title">
+              <div class="settings-group-copy">
+                <h2 id="reduced-motion-title">Reduced Motion</h2>
+                <p>System preference is respected by default. You can also always reduce motion or explicitly allow animations.</p>
+              </div>
+              <label class="settings-select-label" for="reduced-motion-mode">
+                <span>Motion preference</span>
+                <select id="reduced-motion-mode">
+                  <option value="system" selected>Use system preference</option>
+                  <option value="reduce">Always reduce motion</option>
+                  <option value="allow">Allow animations</option>
+                </select>
+              </label>
+            </section>
+            <p id="settings-status" class="settings-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </dialog>
+
+      <details id="credits" class="credits-section">
+        <summary id="credits-summary" class="credits-summary">
+          <span class="credits-title">Credits &amp; Acknowledgements</span>
+          <span class="credits-hint">Project sources and contributors</span>
+        </summary>
+        <div class="credits-content">
+          <section class="credit-group" aria-labelledby="credits-development-title">
+            <h2 id="credits-development-title">Development &amp; Tools</h2>
+            <ul>
+              <li><a href="https://zed.dev/">Zed</a></li>
+              <li><a href="https://www.python.org/">Python</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a>, and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a></li>
+              <li><a href="https://github.com/features/copilot">GitHub Copilot</a></li>
+              <li><a href="https://claude.ai/">Claude</a></li>
+            </ul>
+          </section>
+
+          <section class="credit-group" aria-labelledby="credits-libraries-title">
+            <h2 id="credits-libraries-title">Libraries &amp; APIs</h2>
+            <ul>
+              <li>UmaDataDownloader uses the Python standard library only; no packages are required.</li>
+              <li>Python's standard-library <code>http.server</code> serves the website locally.</li>
+              <li>CharacterPortraitCropper uses <a href="https://pillow.readthedocs.io/en/stable/">Pillow</a> and <a href="https://numpy.org/">NumPy</a>.</li>
+              <li><a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> reads playlist metadata for the collection script.</li>
+              <li><a href="https://developers.google.com/youtube/iframe_api_reference">YouTube IFrame Player API</a> provides website video playback.</li>
+              <li><a id="credits-umapyoi" href="https://umapyoi.net/">Umapyoi.net API</a> (<a href="https://umapyoi.net/docs/index.html">documentation</a>) provides character and outfit data and gallery image URLs.</li>
+            </ul>
+            <p>The website uses native HTML, CSS, and JavaScript without third-party JavaScript libraries or frameworks.</p>
+          </section>
+
+          <section class="credit-group" aria-labelledby="credits-assets-title">
+            <h2 id="credits-assets-title">Artwork &amp; Assets</h2>
+            <p><strong>Official game material:</strong> Umamusume character art and in-game UI sprites are associated with <a href="https://umamusume.jp/">Cygames' official Umamusume site</a> and remain the rights holders' property. UmaVerse is an unofficial fan archive, not a Cygames product.</p>
+            <p><strong>Community-provided resources:</strong> Umapyoi.net provides access to character galleries; it is a data/image source, not the creator of the underlying game artwork. The gacha animation collection is credited to Umadacchi (see Data Sources).</p>
+            <p>The repository does not map individual icons, backgrounds, placeholders, or UI sprites to original source links or contributors. Its local reference-link list is unlabeled, so no more specific asset attribution can be verified.</p>
+          </section>
+
+          <section class="credit-group" aria-labelledby="credits-data-title">
+            <h2 id="credits-data-title">Data Sources</h2>
+            <ul>
+              <li><a href="#credits-umapyoi">Umapyoi.net API</a> for character and outfit metadata and gallery image URLs.</li>
+              <li><a href="https://www.youtube.com/playlist?list=PL0bFrGc4xJt9SYPGQNnqKovaSXgyXffyr">Umadacchi's YouTube playlist</a> for the gacha animation collection.</li>
+            </ul>
+            <blockquote>
+              I didn't build this collection. The collection was built by Umadacchi on YouTube. I simply archive, organize, and make it easier to explore.
+            </blockquote>
+          </section>
+
+          <section class="credit-group" aria-labelledby="credits-creator-title">
+            <h2 id="credits-creator-title">Project Creator</h2>
+            <p><strong>Raisin</strong></p>
+            <ul>
+              <li>Project development</li>
+              <li>Archive organization</li>
+              <li>Catalog management</li>
+              <li>Testing</li>
+            </ul>
+            <p><strong>GitHub:</strong> <a href="https://github.com/Raisin0">github.com/Raisin0</a></p>
+          </section>
+
+          <section class="credit-group" aria-labelledby="credits-thanks-title">
+            <h2 id="credits-thanks-title">Special Thanks</h2>
+            <ul>
+              <li><a href="#credits-umapyoi">Umapyoi.net API</a></li>
+              <li><a href="https://www.youtube.com/playlist?list=PL0bFrGc4xJt9SYPGQNnqKovaSXgyXffyr">Umadacchi's YouTube playlist</a></li>
+            </ul>
+          </section>
+        </div>
+      </details>
+
+      <footer class="page-footer">
+        <span>UMAVERSE</span>
+        <span class="footer-divider" aria-hidden="true"></span>
+        <span>ROSTER DATA FROM THE LOCAL CATALOG</span>
+    </div>
+  </body>
+</html>

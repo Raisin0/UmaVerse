@@ -1,0 +1,37 @@
+{
+  "backgrounds": {
+    "pageTexture": null,
+    "panelTexture": "assets/ui/Umamusume UI sprites/utx_frm_underwindow_listbase_00.png"
+  },
+  "characters": {
+    "placeholder": "assets/characters/placeholder_characters_1.png"
+  },
+  "frames": {
+    "rosterCardDefault": "assets/ui/Umamusume UI sprites/utx_frm_list_base_00_sl.png",
+    "rosterCardSelected": "assets/ui/Umamusume UI sprites/utx_frm_list_base_01_sl.png",
+    "characterSlotDefault": "assets/ui/Umamusume UI sprites/utx_frm_list_base_00_sl.png",
+    "characterSlotSelected": "assets/ui/Umamusume UI sprites/utx_frm_list_base_01_sl.png",
+    "characterNameplate": "assets/ui/Umamusume UI sprites/utx_frm_paddock_charaname_00_sl.png"
+  },
+  "buttons": {
+    "selectTrainee": "assets/ui/Umamusume UI sprites/utx_btn_select_00.png"
+  },
+  "icons": {
+    "search": "assets/ui/Umamusume UI sprites/SearchIcon.png",
+    "closeModal": "assets/ui/Umamusume UI sprites/utx_ico_menu_close_00.png",
+    "shop": "assets/ui/Umamusume UI sprites/utx_ico_shop_097.png",
+    "outfitCategories": {
+      "racewear": "assets/ui/Umamusume UI sprites/utx_ico_strong_star_00.png",
+      "uniform": "assets/ui/Umamusume UI sprites/utx_ico_strong_star_01.png",
+      "conceptArt": "assets/ui/Umamusume UI sprites/utx_ico_strong_star_02.png",
+      "startingFuture": "assets/ui/Umamusume UI sprites/utx_ico_strong_star_03.png"
+    }
+  },
+  "selection": {
+    "trainingTitle": "assets/ui/Umamusume UI sprites/utx_txt_title_00.png",
+    "rouletteStart": "assets/ui/Umamusume UI sprites/utx_txt_roulette_start_00.png"
+  },
+  "decorative": {
+    "pageAccent": null
+  }
+}

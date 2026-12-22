@@ -1,0 +1,8 @@
+*
+!.gitignore
+!.github/
+!.github/**
+!site/
+!site/**
+!tests/
+!tests/**
