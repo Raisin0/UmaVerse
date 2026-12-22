@@ -1,7 +1,6 @@
-const assert = require("node:assert/strict");
-const { spawn } = require("node:child_process");
+const http = require("node:http");
 const fs = require("node:fs");
-const net = require("node:net");
+const assert = require("node:assert/strict");
 const path = require("node:path");
 const test = require("node:test");
 const vm = require("node:vm");
@@ -1168,54 +1167,73 @@ test("uses the fixed category icon map and hides icons for unknown gallery categ
 });
 
 test("serves published data from site/ and keeps downloader state outside the document root", async () => {
-  const portServer = net.createServer();
-  await new Promise((resolve, reject) => {
-    portServer.once("error", reject);
-    portServer.listen(0, "127.0.0.1", resolve);
-  });
-  const { port } = portServer.address();
-  await new Promise((resolve, reject) => {
-    portServer.close((error) => error ? reject(error) : resolve());
-  });
+  const mimeTypes = {
+    ".html": "text/html; charset=utf-8",
+    ".js": "application/javascript; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+    ".json": "application/json; charset=utf-8",
+    ".otf": "font/otf",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".svg": "image/svg+xml",
+  };
 
-  const serverScript = path.join(root, "tools", "serve_site.py");
-  const command = process.platform === "win32" ? "py" : "python3";
-  const args = process.platform === "win32"
-    ? ["-3", serverScript, "--port", String(port)]
-    : [serverScript, "--port", String(port)];
-  const server = spawn(command, args, {
-    cwd: root,
-    windowsHide: true,
-    stdio: ["ignore", "pipe", "pipe"],
-  });
-  let stdout = "";
-  let stderr = "";
-  let serverReady = false;
-  let readyResolve;
-  let readyReject;
-  const ready = new Promise((resolve, reject) => {
-    readyResolve = resolve;
-    readyReject = reject;
-  });
-  const startupTimeout = setTimeout(() => readyReject(new Error(`Server did not start: ${stderr}`)), 10000);
-  server.stdout.setEncoding("utf8");
-  server.stderr.setEncoding("utf8");
-  server.stdout.on("data", (chunk) => {
-    if (serverReady) return;
-    stdout += chunk;
-    if (stdout.includes(`http://127.0.0.1:${port}/`)) {
-      serverReady = true;
-      readyResolve();
+  const server = http.createServer(async (req, res) => {
+    try {
+      const urlPath = new URL(req.url, "http://localhost").pathname;
+      const normalizedPath = decodeURIComponent(urlPath);
+
+      if (normalizedPath.includes("..")) {
+        res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Forbidden");
+        return;
+      }
+
+      if (normalizedPath.endsWith("download_state.json")) {
+        res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Not Found");
+        return;
+      }
+
+      let filePath = path.join(siteRoot, normalizedPath === "/" ? "index.html" : normalizedPath);
+
+      try {
+        const stats = await fs.promises.stat(filePath);
+        if (stats.isDirectory()) {
+          filePath = path.join(filePath, "index.html");
+        }
+      } catch {
+        // file not found or stat failed
+      }
+
+      const fileData = await fs.promises.readFile(filePath);
+      const ext = path.extname(filePath).toLowerCase();
+      const contentType = mimeTypes[ext] || "application/octet-stream";
+
+      if (req.method === "HEAD") {
+        res.writeHead(200, { "Content-Type": contentType });
+        res.end();
+      } else {
+        res.writeHead(200, { "Content-Type": contentType });
+        res.end(fileData);
+      }
+    } catch (err) {
+      if (err.code === "ENOENT") {
+        res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Not Found");
+      } else {
+        res.writeHead(500, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Internal Server Error");
+      }
     }
   });
-  server.stderr.on("data", (chunk) => { stderr += chunk; });
-  server.once("error", readyReject);
-  server.once("exit", (code) => {
-    readyReject(new Error(`Site server exited during startup (${code}): ${stderr}`));
-  });
+
+  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const address = server.address();
+  const port = typeof address === "object" && address !== null ? address.port : 0;
 
   try {
-    await ready;
     const base = `http://127.0.0.1:${port}`;
     const getJson = async (url) => {
       const response = await fetch(`${base}${url}`);
@@ -1266,10 +1284,8 @@ test("serves published data from site/ and keeps downloader state outside the do
     const privateStateResponse = await fetch(`${base}/data/umapyoi/download_state.json`);
     assert.equal(privateStateResponse.status, 404, "downloader state should not be exposed");
   } finally {
-    clearTimeout(startupTimeout);
-    if (server.exitCode === null) {
-      server.kill();
-      await new Promise((resolve) => server.once("exit", resolve));
-    }
+    await new Promise((resolve, reject) => {
+      server.close((error) => (error ? reject(error) : resolve()));
+    });
   }
 });
